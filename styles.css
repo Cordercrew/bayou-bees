@@ -420,3 +420,7 @@ p:last-child{ margin-bottom:0; }
   .story__hero img{ aspect-ratio:4/3; }
 }
 .story__text p:last-child{ font-family:var(--display); font-style:italic; font-size:1.25rem; line-height:1.45; color:var(--accent); margin-top:1.4rem; }
+.social a > div{ display:flex; flex-direction:column; gap:.15rem; }
+.social__name{ font-family:var(--display); font-weight:500; font-size:1.2rem; }
+.social__handle{ font-weight:400; font-size:.82rem; color:var(--ink-soft); }
+.social a{ padding:1.3rem 1.4rem; }
