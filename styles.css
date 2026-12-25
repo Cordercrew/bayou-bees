@@ -398,3 +398,25 @@ p:last-child{ margin-bottom:0; }
 .strip figcaption .cap-more:hover{ text-decoration:underline; }
 .features{ grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); }
 .post__body ol.post__list{ padding-left:1.4rem; }
+
+/* =========================================================================
+   OUR STORY (family section)
+   ========================================================================= */
+.story{ margin-bottom:clamp(3.5rem,7vw,6rem); }
+.story__hero{ margin:0; }
+.story__hero img{ width:100%; aspect-ratio:16/10; object-fit:cover; object-position:50% 45%; border-radius:8px; display:block; }
+.story__grid{ display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(1.5rem,5vw,4rem); margin-top:clamp(2rem,4vw,3rem); align-items:start; }
+.story__head h2{ margin-top:.4rem; }
+.story__text{ font-size:1.06rem; line-height:1.7; }
+.story__text p{ margin:0 0 1.1rem; }
+.story__text p:last-child{ margin-bottom:0; }
+.story__album{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; margin-top:clamp(2rem,4vw,3rem); }
+.story__album figure{ margin:0; }
+.story__album img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:6px; display:block; }
+.story__album figcaption{ font-size:.85rem; color:var(--ink-soft); margin-top:.55rem; line-height:1.4; }
+@media (max-width: 820px){
+  .story__grid{ grid-template-columns:1fr; }
+  .story__album{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .story__hero img{ aspect-ratio:4/3; }
+}
+.story__text p:last-child{ font-family:var(--display); font-style:italic; font-size:1.25rem; line-height:1.45; color:var(--accent); margin-top:1.4rem; }
